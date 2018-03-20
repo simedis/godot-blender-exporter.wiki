@@ -30,3 +30,14 @@ Most things match fairly well but:
 * Active vs Passive is rigid body vs static body
 * The animated checkbox enabled "kinematic"
 * Cone and cylinder will not be supported (Godot doesn't support them)
+
+## Lights
+Sun, spot and point lamps are exported, along with the highlighted properties
+
+![](https://s9.postimg.org/k5u2b61tb/lights.jpg)
+
+For most accurate reproduction of spot and omni lamps, enable the "sphere" checkbox. A warning will be reported if sphere is not enabled, but this is only to warn you that it may not look the same between blender/godot.
+
+* Disabling/enabling shadows is also exported, although you have to be careful because _blender default to casting shadows_. Anything other than "No Shadow" will cast a shadow.
+* Spotlight angular attenuation is exported, although the models for attenuation in blender and godot differ enough that they don't match very well. 
+
