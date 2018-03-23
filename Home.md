@@ -2,7 +2,7 @@ The blender godot exporter converts models from .blend files into escn files. Go
 
 # Exporter Options
 
-**Material Search Paths**
+## Material Search Paths
 
 ![](https://s9.postimg.org/s100cloqn/searchpaths.jpg)
 
