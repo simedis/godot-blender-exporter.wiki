@@ -1,4 +1,16 @@
-These are the features that the exporter from blender to Godot should support in future. 
+These are the features that the exporter from blender to Godot should support in future.
+The elements I consider most important are the ones that cannot be easily created within Godot, and are:
+
+ - Mesh Data
+ - Collision mesh data
+ - Animations (morph targets, skeletons, bone weights)
+
+Materials are also very important, particularly adding support for blender 2.8's EEVEE materials.
+
+
+***
+
+The full list of intended features is:
 
 - [x] Spatial
   - [x] Parenting Relationship
