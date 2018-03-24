@@ -4,13 +4,8 @@ These are the features that the exporter from blender to Godot should support in
   - [x] Parenting Relationship
   - [x] Transformations
 - [x] Camera
-- [ ] Path3d
-- [ ] Sound Sources
-- [ ] Sprite3D (from image type empty)
 
 - [ ] Skeleton/Armatures
-
-- [ ] Particle System
 
 - [ ] MeshInstance
   - [x] Normals/Tangents/Position
@@ -37,11 +32,6 @@ These are the features that the exporter from blender to Godot should support in
     - [ ] Slider Joint
   - [ ] Collision Geometry Only
 
-- [x] Lights
-  - [x] Spot Light
-  - [x] Omni Light
-  - [x] Directional Light
-
 - [ ] Materials
   - [x] Search for existing Godot Materials
   - [ ] Cycles/EEVEE Materials
@@ -49,4 +39,14 @@ These are the features that the exporter from blender to Godot should support in
     - [ ] General node trees
     - [ ] Custom OSL shaders
 
+- [x] Lights
+  - [x] Spot Light
+  - [x] Omni Light
+  - [x] Directional Light
+
 - [ ] Animation Keyframes
+
+- [ ] Path3d
+- [ ] Sound Sources
+- [ ] Sprite3D (from image type empty)
+- [ ] Particle System
