@@ -50,3 +50,4 @@ These are the features that the exporter from blender to Godot should support in
 - [ ] Sound Sources
 - [ ] Sprite3D (from image type empty)
 - [ ] Particle System
+- [ ] Environment/World Settings
