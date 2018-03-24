@@ -48,3 +48,5 @@ These are the features that the exporter from blender to Godot should support in
     - [ ] Simple setup with Principled BSDF as main node + Image/value inputs
     - [ ] General node trees
     - [ ] Custom OSL shaders
+
+- [ ] Animation Keyframes
