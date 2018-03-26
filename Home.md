@@ -17,6 +17,8 @@ The exporter looks at various object properties in order to determine additional
 
 ![](https://s9.postimg.org/4o1ytr8jj/preventexport.jpg)
 
+Objects hidden from the editor (the eye icon) will be exported, and will also be hidden in godot.
+
 
 ## Physics Properties
 Exporting physics properties is done by enabling "Rigid Body" in the physics tab. The highlighted properties are exported:
