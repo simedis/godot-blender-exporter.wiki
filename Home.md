@@ -31,6 +31,10 @@ Most things match fairly well but:
 * The animated checkbox enabled "kinematic"
 * Cone and cylinder will not be supported (Godot doesn't support them)
 
+In games it is quite common to export a mesh just as collision geometry. Unfortunately in blender there is no obvious option for this. Instead, if the object is a physics object and has a maximum draw type of wire, only it's collision geometry is exported:
+
+![](https://s7.postimg.org/a4wj5lmij/colonly.png)
+
 ## Lights
 Sun, spot and point lamps are exported, along with the highlighted properties
 
